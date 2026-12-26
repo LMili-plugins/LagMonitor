@@ -61,13 +61,3 @@
 - 反射类功能（traffic-counter、timings、socket/security 注入）在新版服务端上
   本就可能因内部类变化失效，与本次调度移植无关，未做验证。
 
-## 验证状态
-
-- Maven 全量构建**未完成**：本机内存紧且 Maven 经代理拉中央仓库超时
-  （git-commit-id-plugin 解析阶段卡住），未产出 jar。
-- 替代验证：javac（JDK 25，`--release 17`）编译全部 71 个主源码文件通过
-  （83 个 class），classpath 为 paper-api 1.20.4 + lmili-api 26.3-R0.2 + 其余
-  pom 依赖 jar；唯一例外 `org.bukkit.command.defaults.TimingsCommand` 在
-  spigot-api 里、hub.spigotmc.org 对本机返回 403，验证时用同签名 stub 代替，
-  正常网络下 Maven 会从 hub 拉到真身。
-- 未做任何服务端实机运行验证（Bukkit/Paper/Folia/LMili 均未）。
