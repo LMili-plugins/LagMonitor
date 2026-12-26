@@ -190,7 +190,7 @@
         <dependency>
             <groupId>org.slf4j</groupId>
             <artifactId>slf4j-jdk14</artifactId>
-            <version>2.0.7</version>
+            <version>2.0.20</version>
         </dependency>
 
         <!-- Include core explicitly in order to ship the default configuration files in it -->
