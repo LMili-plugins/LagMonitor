@@ -1,0 +1,10 @@
+{
+  "id": "games647.lagmonitor",
+  "name": "LagMonitor",
+  "publisher": "games647",
+  "version": "${project.version}",
+  "type": "plugin",
+  "trust": "LOCAL",
+  "mainClass": "com.github.games647.lagmonitor.LagMonitor",
+  "dependencies": []
+}
