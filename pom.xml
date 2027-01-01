@@ -26,7 +26,7 @@
 
         <!-- 5.7.5 uses JNA 5.12.1, so this needs to adjusted in the plugin.yml -->
         <junit.jupiter.version>5.9.2</junit.jupiter.version>
-        <oshi.version>6.4.1</oshi.version>
+        <oshi.version>7.9.1</oshi.version>
 
         <!-- LMili port: 1.20.4 is the first line whose paper-api carries
              the Folia scheduler types the adapter compiles against. -->
